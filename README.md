@@ -10,8 +10,8 @@
 1. Buy or download the trial version of [MATLAB](https://www.mathworks.com/products/matlab.html).
 2. Clone the repo
    ```sh
-   git clone https://github.com/DarioArzaba/MATLABScripts.git
-   cd MATLABScripts
+   git clone https://github.com/DarioArzaba/MATLAB-Engineering-Scripts-Archive.git
+   cd MATLAB-Engineering-Scripts-Archive
    ```
 3. Open, edit and run any of the `m` files provided.
 4. Some files require the [MATLAB Support Package for Arduino](https://www.mathworks.com/matlabcentral/fileexchange/47522-matlab-support-package-for-arduino-hardware)
